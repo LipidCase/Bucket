@@ -1,20 +1,20 @@
 {
-    "version": "alpha-smart-6a80483",
+    "version": "alpha-smart-1348c4d",
     "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
     "homepage": "https://github.com/vernesong/mihomo",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vernesong/mihomo/releases/download/Prerelease-Alpha/mihomo-windows-amd64-v3-alpha-smart-6a80483.zip",
-            "hash": "070623f2769ad952e1216dd5c698771ef0368a603d4c144951eb08f4a0cc18ba"
+            "url": "https://github.com/vernesong/mihomo/releases/download/Prerelease-Alpha/mihomo-windows-amd64-v3-alpha-smart-1348c4d.zip",
+            "hash": "a6266da2df06179b1eb461a885d361420f2a6c592cc2ed341107b280a0ae6cc0"
         },
         "32bit": {
-            "url": "https://github.com/vernesong/mihomo/releases/download/Prerelease-Alpha/mihomo-windows-386-alpha-smart-6a80483.zip",
-            "hash": "d5c6cf4e867b62b651d3ff8df5dfcfe786859099ab427245a74cb43653530ef1"
+            "url": "https://github.com/vernesong/mihomo/releases/download/Prerelease-Alpha/mihomo-windows-386-alpha-smart-1348c4d.zip",
+            "hash": "1590cfcc55b7d4691c496058983ab31beb991ba92317a3a7782925efcad42856"
         },
         "arm64": {
-            "url": "https://github.com/vernesong/mihomo/releases/download/Prerelease-Alpha/mihomo-windows-arm64-alpha-smart-6a80483.zip",
-            "hash": "dbd5c5aac6a70e2ed97555aa44b444301b40c548892101cac5d6c1dc42762578"
+            "url": "https://github.com/vernesong/mihomo/releases/download/Prerelease-Alpha/mihomo-windows-arm64-alpha-smart-1348c4d.zip",
+            "hash": "62f80c2f78de3b99aa9d08d6593a2ec5eac18b29d8dab6c60f663c7a3bb8b1d9"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\\mihomo*.exe\" | Rename-Item -NewName 'mihomo.exe'",
